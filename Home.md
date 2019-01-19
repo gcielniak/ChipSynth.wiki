@@ -2,7 +2,8 @@
 
 Registers: frequency, volume, waveform
 
-Waveforms:
+Pacman Waveforms (WF_pacman):
+![WF_pacman](https://github.com/gcielniak/ChipSynth/blob/master/images/waveform_pacman.png)
 
 Adders:
 The sound chip consists of 3 voices which are implemented as 16/20-bit adders pointing an index to a wavetable.
