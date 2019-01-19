@@ -31,10 +31,10 @@ All addresses store only lower 4-bits (nibble),
 # Pacman
 
 ## Supported games
- - Puck Man, SD_pacman, WF_pacman
- - Pac-Man Plus
+ - Puck Man by Namco, SD_pacman, WF_pacman
+ - Pac-Man Plus, same sound as in Puck Man
  - Ms. Pac-Man, SD_pacman, WF_pacman
- - Crush Roller
+ - Crush Roller, Kural Electric, WF_pacman
  - Ponpoko by Sigma Enterprises, SD_ponpoko, WF_pacman
  - Eyes
  - Mr. TNT
