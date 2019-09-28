@@ -1,0 +1,1 @@
+[Ponpoko](http://mamedb.blu-ferret.co.uk/game/ponpoko/) by Sigma Enterprises Inc. (1982). Uses the same hardware as Pacman ([Namco PuckMan](https://github.com/mamedev/mame/blob/master/src/mame/drivers/pacman.cpp)).
