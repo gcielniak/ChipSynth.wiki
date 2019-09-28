@@ -1,1 +1,3 @@
 [Ponpoko](http://mamedb.blu-ferret.co.uk/game/ponpoko/) by Sigma Enterprises Inc. (1982). Uses the same hardware as Pacman ([Namco PuckMan](https://github.com/mamedev/mame/blob/master/src/mame/drivers/pacman.cpp)).
+
+Ponpoko features 12 songs which comprise both special effects (song 1-8) and in-game tunes (9-12). The song data is stored at `0xA358 (SONG_BASE)` which contains 12 16-bit locations for each song. 
